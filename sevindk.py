@@ -1,0 +1,1 @@
+#sevindikle oturuyoruz,çok mutluyum,cemre değilmiş,duruya selam verdim
